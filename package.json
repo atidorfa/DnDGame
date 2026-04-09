@@ -1,0 +1,15 @@
+{
+  "name": "dnd-game",
+  "version": "1.0.0",
+  "description": "AI-powered Dungeons & Dragons 5e game with persistent heroes, fantasy world map and ElevenLabs narrator",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "@elevenlabs/elevenlabs-js": "^2.41.1",
+    "express": "^4.21.0"
+  }
+}

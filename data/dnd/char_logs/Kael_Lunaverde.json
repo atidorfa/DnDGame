@@ -1,0 +1,70 @@
+{
+  "name": "Kael Lunaverde",
+  "race": "Semielfo",
+  "class": "Hechicero",
+  "createdAt": "2026-04-04T00:00:38.272Z",
+  "statsHistory": [
+    {
+      "turn": 0,
+      "gameId": "dnd_1775259790813",
+      "timestamp": "2026-04-04T00:00:38.272Z",
+      "level": 1,
+      "hp": 7,
+      "maxHp": 7,
+      "ac": 11,
+      "str": 10,
+      "dex": 12,
+      "con": 14,
+      "int": 13,
+      "wis": 11,
+      "cha": 16,
+      "xp": 0,
+      "gold": 15
+    }
+  ],
+  "events": [
+    {
+      "type": "created",
+      "turn": 0,
+      "gameId": "dnd_1775259790813",
+      "timestamp": "2026-04-04T00:00:38.272Z",
+      "desc": "Kael Lunaverde fue creado como Semielfo Hechicero"
+    }
+  ],
+  "combatRecord": {
+    "fights": 0,
+    "wins": 0,
+    "kills": 0,
+    "damageDealt": 0,
+    "damageTaken": 0,
+    "crits": 0,
+    "fumbles": 0,
+    "deathSaves": {
+      "success": 0,
+      "fail": 0
+    },
+    "timesDown": 0
+  },
+  "skillsUsed": {},
+  "itemsFound": [],
+  "relationships": {},
+  "titles": [],
+  "games": [
+    "dnd_1775259790813"
+  ],
+  "currentStats": {
+    "level": 1,
+    "hp": 7,
+    "maxHp": 7,
+    "ac": 11,
+    "str": 10,
+    "dex": 12,
+    "con": 14,
+    "int": 13,
+    "wis": 11,
+    "cha": 16,
+    "xp": 0,
+    "gold": 15
+  },
+  "summary": "Kael Lunaverde: Semielfo Hechicero Nv1. Recién creado."
+}

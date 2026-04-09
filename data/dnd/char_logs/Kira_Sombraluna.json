@@ -1,0 +1,586 @@
+{
+  "name": "Kira Sombraluna",
+  "race": "Halfling",
+  "class": "Pícaro",
+  "createdAt": "2026-04-03T10:06:16.703Z",
+  "statsHistory": [
+    {
+      "turn": 0,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:06:16.703Z",
+      "level": 1,
+      "hp": 9,
+      "maxHp": 9,
+      "ac": 13,
+      "str": 10,
+      "dex": 17,
+      "con": 13,
+      "int": 14,
+      "wis": 12,
+      "cha": 15,
+      "xp": 90,
+      "gold": 20
+    },
+    {
+      "turn": 18,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:18:45.955Z",
+      "name": "Kira Sombraluna",
+      "race": "Halfling",
+      "class": "Pícaro",
+      "level": 1,
+      "hp": 7,
+      "maxHp": 9,
+      "ac": 13,
+      "str": 10,
+      "dex": 17,
+      "con": 13,
+      "int": 14,
+      "wis": 12,
+      "cha": 15,
+      "inventory": [
+        "Daga",
+        "Daga arrojadiza",
+        "Armadura de cuero",
+        "Kit de ladrón",
+        "Poción de curación",
+        "Ganzúas",
+        "Bolsa de componentes",
+        "Antorcha consagrada (activa)",
+        "Antorchas (2)",
+        "Raciones (5 días)",
+        "Amuleto de Selenthia (poder debilitado)"
+      ],
+      "trait": "Tiene la compulsión de coleccionar objetos brillantes or únicos, sin importar su valor real o las consecuencias de tomarlos",
+      "backstory": "Una halfling pícara con dedos ligeros y un ojo entrenado for los tesoros ocultos",
+      "skills": [
+        "Sigilo",
+        "Juego de manos",
+        "Engaño",
+        "Percepción",
+        "Acrobacias",
+        "Ritual de Purificación"
+      ],
+      "xp": 130,
+      "gold": 20,
+      "status": "agotada pero viva"
+    },
+    {
+      "turn": 19,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:20:10.859Z",
+      "name": "Kira Sombraluna",
+      "race": "Halfling",
+      "class": "Pícaro",
+      "level": 2,
+      "hp": 15,
+      "maxHp": 15,
+      "ac": 13,
+      "str": 10,
+      "dex": 18,
+      "con": 13,
+      "int": 14,
+      "wis": 12,
+      "cha": 15,
+      "inventory": [
+        "Daga",
+        "Daga arrojadiza",
+        "Armadura de cuero",
+        "Kit de ladrón",
+        "Poción de curación superior",
+        "Ganzúas",
+        "Bolsa de componentes",
+        "Antorcha eterna de Selenthia",
+        "Antorchas (2)",
+        "Raciones (5 días)",
+        "Amuleto de Selenthia (completamente purificado)"
+      ],
+      "trait": "Tiene la compulsión de coleccionar objetos brillantes or únicos, sin importar su valor real o las consecuencias de tomarlos",
+      "backstory": "Una halfling pícara con dedos ligeros y un ojo entrenado for los tesoros ocultos",
+      "skills": [
+        "Sigilo",
+        "Juego de manos",
+        "Engaño",
+        "Percepción",
+        "Acrobacias",
+        "Ritual de Purificación Avanzado"
+      ],
+      "xp": 330,
+      "gold": 100,
+      "status": "exhausta pero triunfante"
+    },
+    {
+      "turn": 5,
+      "gameId": "dnd_1775230591470",
+      "timestamp": "2026-04-03T15:46:51.477Z",
+      "name": "Kira Sombraluna",
+      "race": "Halfling",
+      "class": "Pícaro",
+      "level": 2,
+      "hp": 15,
+      "maxHp": 15,
+      "ac": 13,
+      "str": 10,
+      "dex": 18,
+      "con": 13,
+      "int": 14,
+      "wis": 12,
+      "cha": 15,
+      "inventory": [
+        "Daga",
+        "Daga arrojadiza",
+        "Armadura de cuero",
+        "Kit de ladrón",
+        "Poción de curación superior",
+        "Ganzúas",
+        "Bolsa de componentes",
+        "Antorcha eterna de Selenthia",
+        "Antorchas (2)",
+        "Raciones (5 días)",
+        "Amuleto de Selenthia (completamente purificado)"
+      ],
+      "trait": "Tiene la compulsión de coleccionar objetos brillantes or únicos, sin importar su valor real o las consecuencias de tomarlos",
+      "backstory": "Una halfling pícara con dedos ligeros y un ojo entrenado for los tesoros ocultos",
+      "skills": [
+        "Sigilo",
+        "Juego de manos",
+        "Engaño",
+        "Percepción",
+        "Acrobacias",
+        "Ritual de Purificación Avanzado"
+      ],
+      "xp": 345,
+      "gold": 100,
+      "status": "vivo"
+    }
+  ],
+  "events": [
+    {
+      "type": "created",
+      "turn": 0,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:06:16.703Z",
+      "desc": "Kira Sombraluna fue creado como Halfling Pícaro"
+    },
+    {
+      "type": "boss",
+      "turn": 11,
+      "gameId": "dnd_1775208762206",
+      "desc": "boss: ¡CRASH! El primer golpe contra las puertas de roble hace temblar toda la iglesia",
+      "timestamp": "2026-04-03T10:06:16.705Z"
+    },
+    {
+      "type": "loot",
+      "turn": 12,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:08:29.434Z",
+      "desc": "Obtuvo: Daga"
+    },
+    {
+      "type": "loot",
+      "turn": 12,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:08:29.434Z",
+      "desc": "Obtuvo: Daga arrojadiza"
+    },
+    {
+      "type": "loot",
+      "turn": 12,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:08:29.434Z",
+      "desc": "Obtuvo: Armadura de cuero"
+    },
+    {
+      "type": "loot",
+      "turn": 12,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:08:29.434Z",
+      "desc": "Obtuvo: Kit de ladrón"
+    },
+    {
+      "type": "loot",
+      "turn": 12,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:08:29.434Z",
+      "desc": "Obtuvo: Poción de curación"
+    },
+    {
+      "type": "loot",
+      "turn": 12,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:08:29.434Z",
+      "desc": "Obtuvo: Ganzúas"
+    },
+    {
+      "type": "loot",
+      "turn": 12,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:08:29.434Z",
+      "desc": "Obtuvo: Bolsa de componentes"
+    },
+    {
+      "type": "loot",
+      "turn": 12,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:08:29.434Z",
+      "desc": "Obtuvo: Antorchas (3)"
+    },
+    {
+      "type": "loot",
+      "turn": 12,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:08:29.434Z",
+      "desc": "Obtuvo: Raciones (5 días)"
+    },
+    {
+      "type": "loot",
+      "turn": 12,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:08:29.434Z",
+      "desc": "Obtuvo: Amuleto de plata élfica"
+    },
+    {
+      "type": "loot",
+      "turn": 14,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:12:51.253Z",
+      "desc": "Obtuvo: Amuleto de Selenthia (despertando)"
+    },
+    {
+      "type": "boss",
+      "turn": 14,
+      "gameId": "dnd_1775208762206",
+      "desc": "boss: Aunque Atidorfa logra rociar el agua bendita sobre su espada, la tensión del mom",
+      "timestamp": "2026-04-03T10:12:51.255Z"
+    },
+    {
+      "type": "action",
+      "turn": 14,
+      "gameId": "dnd_1775208762206",
+      "desc": "Acción: Resultado de tirada de Ataque Bendito: 9 (DC 13) - fallo",
+      "timestamp": "2026-04-03T10:12:51.256Z"
+    },
+    {
+      "type": "loot",
+      "turn": 16,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:16:15.251Z",
+      "desc": "Obtuvo: Aceite consagrado"
+    },
+    {
+      "type": "loot",
+      "turn": 16,
+      "gameId": "dnd_1775208762206",
+      "desc": "Obtuvo Aceite consagrado",
+      "timestamp": "2026-04-03T10:16:15.255Z"
+    },
+    {
+      "type": "action",
+      "turn": 16,
+      "gameId": "dnd_1775208762206",
+      "desc": "Acción: Pedirle inmediatamente a Atidorfa su aceite consagrado para ",
+      "timestamp": "2026-04-03T10:16:15.256Z"
+    },
+    {
+      "type": "loot",
+      "turn": 17,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:17:34.878Z",
+      "desc": "Obtuvo: Antorchas (2)"
+    },
+    {
+      "type": "loot",
+      "turn": 17,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:17:34.878Z",
+      "desc": "Obtuvo: Amuleto de Selenthia (canalizando poder)"
+    },
+    {
+      "type": "boss",
+      "turn": 17,
+      "gameId": "dnd_1775208762206",
+      "desc": "boss: Atidorfa se posiciona como un bastión inquebrantable junto a Kira, su escudo alz",
+      "timestamp": "2026-04-03T10:17:34.881Z"
+    },
+    {
+      "type": "loot",
+      "turn": 18,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:18:45.955Z",
+      "desc": "Obtuvo: Antorcha consagrada (activa)"
+    },
+    {
+      "type": "loot",
+      "turn": 18,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:18:45.955Z",
+      "desc": "Obtuvo: Amuleto de Selenthia (poder debilitado)"
+    },
+    {
+      "type": "victory",
+      "turn": 18,
+      "gameId": "dnd_1775208762206",
+      "desc": "victory: ¡El ritual funciona! Ondas de luz plateada-dorada se expanden desde la antorcha ",
+      "timestamp": "2026-04-03T10:18:45.956Z"
+    },
+    {
+      "type": "levelup",
+      "turn": 19,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:20:10.859Z",
+      "desc": "Subió a nivel 2! (level: 1→2, hp: 7→15, maxHp: 9→15, dex: 17→18, xp: 130→330, gold: 20→100)"
+    },
+    {
+      "type": "loot",
+      "turn": 19,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:20:10.859Z",
+      "desc": "Obtuvo: Poción de curación superior"
+    },
+    {
+      "type": "loot",
+      "turn": 19,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:20:10.859Z",
+      "desc": "Obtuvo: Antorcha eterna de Selenthia"
+    },
+    {
+      "type": "loot",
+      "turn": 19,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:20:10.859Z",
+      "desc": "Obtuvo: Amuleto de Selenthia (completamente purificado)"
+    },
+    {
+      "type": "levelup",
+      "turn": 19,
+      "gameId": "dnd_1775208762206",
+      "desc": "levelup: ¡Un milagro divino se despliega ante todos! El crítico éxito del ritual desencad",
+      "timestamp": "2026-04-03T10:20:10.860Z"
+    },
+    {
+      "type": "loot",
+      "turn": 19,
+      "gameId": "dnd_1775208762206",
+      "desc": "Obtuvo Amuleto de Selenthia purificado",
+      "timestamp": "2026-04-03T10:20:10.861Z"
+    },
+    {
+      "type": "loot",
+      "turn": 19,
+      "gameId": "dnd_1775208762206",
+      "desc": "Obtuvo Antorcha eterna de Selenthia",
+      "timestamp": "2026-04-03T10:20:10.861Z"
+    },
+    {
+      "type": "loot",
+      "turn": 19,
+      "gameId": "dnd_1775208762206",
+      "desc": "Obtuvo Poción de curación superior",
+      "timestamp": "2026-04-03T10:20:10.862Z"
+    },
+    {
+      "type": "victory",
+      "turn": 20,
+      "gameId": "dnd_1775208762206",
+      "desc": "victory: Los primeros rayos del amanecer se filtran a través de las ventanas purificadas ",
+      "timestamp": "2026-04-03T10:23:04.148Z"
+    },
+    {
+      "type": "action",
+      "turn": 4,
+      "gameId": "dnd_1775230591470",
+      "desc": "Acción: Resultado de tirada de Medicina: 3 (DC 15) - fallo",
+      "timestamp": "2026-04-03T15:45:29.391Z"
+    },
+    {
+      "type": "action",
+      "turn": 5,
+      "gameId": "dnd_1775230591470",
+      "desc": "Acción: Concentrarte en las pulsaciones de tu amuleto purificado y s",
+      "timestamp": "2026-04-03T15:46:51.480Z"
+    }
+  ],
+  "combatRecord": {
+    "fights": 8,
+    "wins": 0,
+    "kills": 0,
+    "damageDealt": 0,
+    "damageTaken": 0,
+    "crits": 0,
+    "fumbles": 0,
+    "deathSaves": {
+      "success": 0,
+      "fail": 0
+    },
+    "timesDown": 0
+  },
+  "skillsUsed": {
+    "Ritual de Purificación": 2,
+    "Ritual de Purificación Avanzado": 1
+  },
+  "itemsFound": [
+    {
+      "item": "Daga",
+      "turn": 12,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:08:29.434Z"
+    },
+    {
+      "item": "Daga arrojadiza",
+      "turn": 12,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:08:29.434Z"
+    },
+    {
+      "item": "Armadura de cuero",
+      "turn": 12,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:08:29.434Z"
+    },
+    {
+      "item": "Kit de ladrón",
+      "turn": 12,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:08:29.434Z"
+    },
+    {
+      "item": "Poción de curación",
+      "turn": 12,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:08:29.434Z"
+    },
+    {
+      "item": "Ganzúas",
+      "turn": 12,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:08:29.434Z"
+    },
+    {
+      "item": "Bolsa de componentes",
+      "turn": 12,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:08:29.434Z"
+    },
+    {
+      "item": "Antorchas (3)",
+      "turn": 12,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:08:29.434Z"
+    },
+    {
+      "item": "Raciones (5 días)",
+      "turn": 12,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:08:29.434Z"
+    },
+    {
+      "item": "Amuleto de plata élfica",
+      "turn": 12,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:08:29.434Z"
+    },
+    {
+      "item": "Amuleto de Selenthia (despertando)",
+      "turn": 14,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:12:51.253Z"
+    },
+    {
+      "item": "Aceite consagrado",
+      "turn": 16,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:16:15.251Z"
+    },
+    {
+      "item": "Antorchas (2)",
+      "turn": 17,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:17:34.878Z"
+    },
+    {
+      "item": "Amuleto de Selenthia (canalizando poder)",
+      "turn": 17,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:17:34.878Z"
+    },
+    {
+      "item": "Antorcha consagrada (activa)",
+      "turn": 18,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:18:45.955Z"
+    },
+    {
+      "item": "Amuleto de Selenthia (poder debilitado)",
+      "turn": 18,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:18:45.955Z"
+    },
+    {
+      "item": "Poción de curación superior",
+      "turn": 19,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:20:10.859Z"
+    },
+    {
+      "item": "Antorcha eterna de Selenthia",
+      "turn": 19,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:20:10.859Z"
+    },
+    {
+      "item": "Amuleto de Selenthia (completamente purificado)",
+      "turn": 19,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:20:10.859Z"
+    }
+  ],
+  "relationships": {},
+  "titles": [],
+  "games": [
+    "dnd_1775208762206",
+    "dnd_1775230591470"
+  ],
+  "currentStats": {
+    "level": 2,
+    "hp": 15,
+    "maxHp": 15,
+    "ac": 13,
+    "str": 10,
+    "dex": 18,
+    "con": 13,
+    "int": 14,
+    "wis": 12,
+    "cha": 15,
+    "xp": 345,
+    "gold": 100,
+    "inventory": [
+      "Daga",
+      "Daga arrojadiza",
+      "Armadura de cuero",
+      "Kit de ladrón",
+      "Poción de curación superior",
+      "Ganzúas",
+      "Bolsa de componentes",
+      "Antorcha eterna de Selenthia",
+      "Antorchas (2)",
+      "Raciones (5 días)",
+      "Amuleto de Selenthia (completamente purificado)"
+    ],
+    "name": "Kira Sombraluna",
+    "race": "Halfling",
+    "class": "Pícaro",
+    "trait": "Tiene la compulsión de coleccionar objetos brillantes or únicos, sin importar su valor real o las consecuencias de tomarlos",
+    "backstory": "Una halfling pícara con dedos ligeros y un ojo entrenado for los tesoros ocultos",
+    "skills": [
+      "Sigilo",
+      "Juego de manos",
+      "Engaño",
+      "Percepción",
+      "Acrobacias",
+      "Ritual de Purificación Avanzado"
+    ],
+    "status": "vivo"
+  },
+  "summary": "Kira Sombraluna: Halfling Pícaro Nv1. Recién creado."
+}

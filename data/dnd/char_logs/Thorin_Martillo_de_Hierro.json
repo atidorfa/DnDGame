@@ -1,0 +1,219 @@
+{
+  "name": "Thorin Martillo de Hierro",
+  "race": "Enano",
+  "class": "Guerrero",
+  "createdAt": "2026-04-03T23:48:02.246Z",
+  "statsHistory": [
+    {
+      "turn": 0,
+      "gameId": "dnd_1775259790813",
+      "timestamp": "2026-04-03T23:48:02.246Z",
+      "level": 1,
+      "hp": 12,
+      "maxHp": 12,
+      "ac": 16,
+      "str": 16,
+      "dex": 12,
+      "con": 15,
+      "int": 10,
+      "wis": 13,
+      "cha": 8,
+      "xp": 0,
+      "gold": 15
+    },
+    {
+      "turn": 8,
+      "gameId": "dnd_1775259790813",
+      "timestamp": "2026-04-03T23:50:24.948Z",
+      "name": "Thorin Martillo de Hierro",
+      "race": "Enano",
+      "class": "Guerrero",
+      "level": 1,
+      "hp": 12,
+      "maxHp": 12,
+      "ac": 16,
+      "str": 16,
+      "dex": 12,
+      "con": 15,
+      "int": 10,
+      "wis": 13,
+      "cha": 8,
+      "inventory": [
+        "Martillo de guerra",
+        "Armadura de cota de mallas",
+        "Escudo",
+        "Jabalinas (4)",
+        "Pack de explorador",
+        "Kit de herrero"
+      ],
+      "trait": "Nunca retrocede ante una pelea y tiene un profundo respeto por la artesanía de calidad",
+      "backstory": "Herrero de las montañas que dejó su forja familiar para buscar metales raros y probar su valor en batalla. Su martillo fue forjado por su abuelo y lleva las runas de su clan.",
+      "skills": [
+        "Atletismo",
+        "Intimidación"
+      ],
+      "xp": 25,
+      "gold": 15,
+      "status": "vivo"
+    }
+  ],
+  "events": [
+    {
+      "type": "created",
+      "turn": 0,
+      "gameId": "dnd_1775259790813",
+      "timestamp": "2026-04-03T23:48:02.246Z",
+      "desc": "Thorin Martillo de Hierro fue creado como Enano Guerrero"
+    },
+    {
+      "type": "loot",
+      "turn": 7,
+      "gameId": "dnd_1775259790813",
+      "timestamp": "2026-04-03T23:49:02.159Z",
+      "desc": "Obtuvo: Martillo de guerra"
+    },
+    {
+      "type": "loot",
+      "turn": 7,
+      "gameId": "dnd_1775259790813",
+      "timestamp": "2026-04-03T23:49:02.159Z",
+      "desc": "Obtuvo: Armadura de cota de mallas"
+    },
+    {
+      "type": "loot",
+      "turn": 7,
+      "gameId": "dnd_1775259790813",
+      "timestamp": "2026-04-03T23:49:02.159Z",
+      "desc": "Obtuvo: Escudo"
+    },
+    {
+      "type": "loot",
+      "turn": 7,
+      "gameId": "dnd_1775259790813",
+      "timestamp": "2026-04-03T23:49:02.159Z",
+      "desc": "Obtuvo: Jabalinas (4)"
+    },
+    {
+      "type": "loot",
+      "turn": 7,
+      "gameId": "dnd_1775259790813",
+      "timestamp": "2026-04-03T23:49:02.159Z",
+      "desc": "Obtuvo: Pack de explorador"
+    },
+    {
+      "type": "loot",
+      "turn": 7,
+      "gameId": "dnd_1775259790813",
+      "timestamp": "2026-04-03T23:49:02.159Z",
+      "desc": "Obtuvo: Kit de herrero"
+    },
+    {
+      "type": "action",
+      "turn": 8,
+      "gameId": "dnd_1775259790813",
+      "desc": "Acción: Cargar con furia bárbara contra la Sombra más cercana, ataca",
+      "timestamp": "2026-04-03T23:50:24.950Z"
+    },
+    {
+      "type": "action",
+      "turn": 13,
+      "gameId": "dnd_1775259790813",
+      "desc": "Acción: Gritar un desafío intimidante para que todas las criaturas t",
+      "timestamp": "2026-04-03T23:56:12.458Z"
+    }
+  ],
+  "combatRecord": {
+    "fights": 9,
+    "wins": 0,
+    "kills": 0,
+    "damageDealt": 0,
+    "damageTaken": 0,
+    "crits": 0,
+    "fumbles": 0,
+    "deathSaves": {
+      "success": 0,
+      "fail": 0
+    },
+    "timesDown": 0
+  },
+  "skillsUsed": {
+    "Fuerza + Atletismo": 1,
+    "Carisma + Intimidación": 1
+  },
+  "itemsFound": [
+    {
+      "item": "Martillo de guerra",
+      "turn": 7,
+      "gameId": "dnd_1775259790813",
+      "timestamp": "2026-04-03T23:49:02.159Z"
+    },
+    {
+      "item": "Armadura de cota de mallas",
+      "turn": 7,
+      "gameId": "dnd_1775259790813",
+      "timestamp": "2026-04-03T23:49:02.159Z"
+    },
+    {
+      "item": "Escudo",
+      "turn": 7,
+      "gameId": "dnd_1775259790813",
+      "timestamp": "2026-04-03T23:49:02.159Z"
+    },
+    {
+      "item": "Jabalinas (4)",
+      "turn": 7,
+      "gameId": "dnd_1775259790813",
+      "timestamp": "2026-04-03T23:49:02.159Z"
+    },
+    {
+      "item": "Pack de explorador",
+      "turn": 7,
+      "gameId": "dnd_1775259790813",
+      "timestamp": "2026-04-03T23:49:02.159Z"
+    },
+    {
+      "item": "Kit de herrero",
+      "turn": 7,
+      "gameId": "dnd_1775259790813",
+      "timestamp": "2026-04-03T23:49:02.159Z"
+    }
+  ],
+  "relationships": {},
+  "titles": [],
+  "games": [
+    "dnd_1775259790813"
+  ],
+  "currentStats": {
+    "level": 1,
+    "hp": 12,
+    "maxHp": 12,
+    "ac": 16,
+    "str": 16,
+    "dex": 12,
+    "con": 15,
+    "int": 10,
+    "wis": 13,
+    "cha": 8,
+    "xp": 25,
+    "gold": 15,
+    "inventory": [
+      "Martillo de guerra",
+      "Armadura de cota de mallas",
+      "Escudo",
+      "Jabalinas (4)",
+      "Pack de explorador",
+      "Kit de herrero"
+    ],
+    "name": "Thorin Martillo de Hierro",
+    "race": "Enano",
+    "class": "Guerrero",
+    "trait": "Nunca retrocede ante una pelea y tiene un profundo respeto por la artesanía de calidad",
+    "backstory": "Herrero de las montañas que dejó su forja familiar para buscar metales raros y probar su valor en batalla. Su martillo fue forjado por su abuelo y lleva las runas de su clan.",
+    "skills": [
+      "Atletismo",
+      "Intimidación"
+    ],
+    "status": "vivo"
+  },
+  "summary": "Thorin Martillo de Hierro: Enano Guerrero Nv1. Recién creado."
+}

@@ -1,0 +1,101 @@
+{
+  "id": "dnd_1775207271438",
+  "userId": "darkness",
+  "playerCount": 2,
+  "setting": "fantasía medieval épica",
+  "characters": [
+    {
+      "name": "Atidorfa Sangre de Dragón",
+      "race": "Elfo",
+      "class": "Paladín",
+      "level": 1,
+      "hp": 11,
+      "maxHp": 11,
+      "ac": 16,
+      "str": 16,
+      "dex": 12,
+      "con": 14,
+      "int": 11,
+      "wis": 15,
+      "cha": 17,
+      "inventory": [
+        "Espada larga",
+        "Escudo",
+        "Cota de malla",
+        "Símbolo sagrado",
+        "Poción de curación",
+        "Cuerda (50 pies)",
+        "Kit de explorador"
+      ],
+      "trait": "Cree firmemente que el honor es más valioso que la vida, y siempre cumple sus promesas sin importar el costo personal",
+      "backstory": "Un noble paladín élfico que ha jurado proteger a los inocentes y defender la justicia con su vida",
+      "skills": [
+        "Religión",
+        "Intimidación",
+        "Medicina",
+        "Perspicacia"
+      ],
+      "xp": 0,
+      "gold": 25,
+      "status": "vivo"
+    },
+    {
+      "name": "Kira Sombraluna",
+      "race": "Halfling",
+      "class": "Pícaro",
+      "level": 1,
+      "hp": 9,
+      "maxHp": 9,
+      "ac": 13,
+      "str": 10,
+      "dex": 17,
+      "con": 13,
+      "int": 14,
+      "wis": 12,
+      "cha": 15,
+      "inventory": [
+        "Daga",
+        "Daga arrojadiza",
+        "Armadura de cuero",
+        "Kit de ladrón",
+        "Poción de curación",
+        "Ganzúas",
+        "Bolsa de componentes",
+        "Antorchas (3)",
+        "Raciones (5 días)"
+      ],
+      "trait": "Tiene la compulsión de coleccionar objetos brillantes o únicos, sin importar su valor real o las consecuencias de tomarlos",
+      "backstory": "Una halfling pícara con dedos ligeros y un ojo entrenado para los tesoros ocultos",
+      "skills": [
+        "Sigilo",
+        "Juego de manos",
+        "Engaño",
+        "Percepción",
+        "Acrobacias"
+      ],
+      "xp": 0,
+      "gold": 20,
+      "status": "vivo"
+    }
+  ],
+  "history": [
+    {
+      "role": "assistant",
+      "content": "```json\n{\n  \"narrative\": \"Las campanas de la ciudad de Pedraverde resuenan con urgencia a través de la bruma matutina. En la posada 'El Jabalí Dorado', dos veteranos aventureros alzan la vista de sus desayunos al escuchar el toque de alarma. Atidorfa Sangre de Dragón, el noble paladín élfico, deja su copa de vino sobre la mesa de roble mientras sus ojos dorados brillan con determinación. A su lado, Kira Sombraluna, la astuta halfling, ya está guardando discretamente una cuchara de plata que había 'encontrado' en su bolsillo.\\n\\nLa puerta de la posada se abre violentamente y entra corriendo Maese Aldwin, el escriba del alcalde, con el rostro pálido y sudoroso. '¡Por favor, aventureros experimentados!' grita mientras se acerca a vuestra mesa. 'Las Ruinas de Koreth han despertado. Luces extrañas danzan entre sus torres derruidas cada noche, y los comerciantes que pasan por el Sendero del Norte hablan de sombras que caminan y susurros en lenguas olvidadas. Tres caravanas han desaparecido ya.'\\n\\nEl escriba deposita una bolsa de cuero sobre la mesa que tintinea con el sonido inconfundible del oro. 'El alcalde ofrece 200 monedas de oro a quien investigue estas ruinas y detenga la amenaza. Pero debéis partir hoy mismo, antes de que el mal se extienda a nuestra ciudad.' El fuego de la chimenea parece temblar mientras el viento ulula fuera, como si la propia naturaleza presintiera la oscuridad que se cierne sobre la región.\",\n  \"options\": [\n    \"Aceptar inmediatamente la misión y partir hacia las Ruinas de Koreth sin demora\",\n    \"Interrogar al escriba para obtener más detalles sobre las desapariciones y los fenómenos extraños\",\n    \"Sugerir reunir más información en la ciudad antes de partir, visitando a supervivientes o testigos\",\n    \"Proponer buscar otros aventureros en la ciudad para reforzar vuestro grupo antes de enfrentar lo desconocido\"\n  ],\n  \"diceCheck\": null,\n  \"combat\": null,\n  \"characters\": [\n    {\n      \"name\": \"Atidorfa Sangre de Dragón\",\n      \"race\": \"Elfo\",\n      \"class\": \"Paladín\",\n      \"level\": 1,\n      \"hp\": 11,\n      \"maxHp\": 11,\n      \"ac\": 16,\n      \"str\": 16,\n      \"dex\": 12,\n      \"con\": 14,\n      \"int\": 11,\n      \"wis\": 15,\n      \"cha\": 17,\n      \"inventory\": [\"Espada larga\", \"Escudo\", \"Cota de malla\", \"Símbolo sagrado\", \"Poción de curación\", \"Cuerda (50 pies)\", \"Kit de explorador\"],\n      \"trait\": \"Cree firmemente que el honor es más valioso que la vida, y siempre cumple sus promesas sin importar el costo personal\",\n      \"backstory\": \"Un noble paladín élfico que ha jurado proteger a los inocentes y defender la justicia con su vida\",\n      \"skills\": [\"Religión\", \"Intimidación\", \"Medicina\", \"Perspicacia\"],\n      \"xp\": 0,\n      \"gold\": 25,\n      \"status\": \"vivo\"\n    },\n    {\n      \"name\": \"Kira Sombraluna\",\n      \"race\": \"Halfling\",\n      \"class\": \"Pícaro\",\n      \"level\": 1,\n      \"hp\": 9,\n      \"maxHp\": 9,\n      \"ac\": 13,\n      \"str\": 10,\n      \"dex\": 17,\n      \"con\": 13,\n      \"int\": 14,\n      \"wis\": 12,\n      \"cha\": 15,\n      \"inventory\": [\"Daga\", \"Daga arrojadiza\", \"Armadura de cuero\", \"Kit de ladrón\", \"Poción de curación\", \"Ganzúas\", \"Bolsa de componentes\", \"Antorchas (3)\", \"Raciones (5 días)\"],\n      \"trait\": \"Tiene la compulsión de coleccionar objetos brillantes o únicos, sin importar su valor real o las consecuencias de tomarlos\",\n      \"backstory\": \"Una halfling pícara con dedos ligeros y un ojo entrenado para los tesoros ocultos\",\n      \"skills\": [\"Sigilo\", \"Juego de manos\", \"Engaño\", \"Percepción\", \"Acrobacias\"],\n      \"xp\": 0,\n      \"gold\": 20,\n      \"status\": \"vivo\"\n    }\n  ],\n  \"event\": null,\n  \"loot\": null,\n  \"ambiance\": \"mysterious\"\n}\n```"
+    }
+  ],
+  "narrative": [
+    "Las campanas de la ciudad de Pedraverde resuenan con urgencia a través de la bruma matutina. En la posada 'El Jabalí Dorado', dos veteranos aventureros alzan la vista de sus desayunos al escuchar el toque de alarma. Atidorfa Sangre de Dragón, el noble paladín élfico, deja su copa de vino sobre la mesa de roble mientras sus ojos dorados brillan con determinación. A su lado, Kira Sombraluna, la astuta halfling, ya está guardando discretamente una cuchara de plata que había 'encontrado' en su bolsillo.\n\nLa puerta de la posada se abre violentamente y entra corriendo Maese Aldwin, el escriba del alcalde, con el rostro pálido y sudoroso. '¡Por favor, aventureros experimentados!' grita mientras se acerca a vuestra mesa. 'Las Ruinas de Koreth han despertado. Luces extrañas danzan entre sus torres derruidas cada noche, y los comerciantes que pasan por el Sendero del Norte hablan de sombras que caminan y susurros en lenguas olvidadas. Tres caravanas han desaparecido ya.'\n\nEl escriba deposita una bolsa de cuero sobre la mesa que tintinea con el sonido inconfundible del oro. 'El alcalde ofrece 200 monedas de oro a quien investigue estas ruinas y detenga la amenaza. Pero debéis partir hoy mismo, antes de que el mal se extienda a nuestra ciudad.' El fuego de la chimenea parece temblar mientras el viento ulula fuera, como si la propia naturaleza presintiera la oscuridad que se cierne sobre la región."
+  ],
+  "memory": {
+    "title": "Nueva Aventura",
+    "summary": "Las campanas de la ciudad de Pedraverde resuenan con urgencia a través de la bruma matutina. En la posada 'El Jabalí Dorado', dos veteranos aventureros alzan la vista de sus desayunos al escuchar el t",
+    "keyEvents": [
+      "La aventura comienza"
+    ],
+    "currentSituation": "Los héroes se reúnen",
+    "mood": "mysterious"
+  },
+  "turn": 1,
+  "createdAt": "2026-04-03T09:08:13.757Z"
+}

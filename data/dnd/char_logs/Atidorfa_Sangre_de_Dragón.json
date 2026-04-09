@@ -1,0 +1,742 @@
+{
+  "name": "Atidorfa Sangre de Dragón",
+  "race": "Elfo",
+  "class": "Paladín",
+  "createdAt": "2026-04-03T10:06:16.702Z",
+  "statsHistory": [
+    {
+      "turn": 0,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:06:16.702Z",
+      "level": 1,
+      "hp": 11,
+      "maxHp": 11,
+      "ac": 16,
+      "str": 16,
+      "dex": 12,
+      "con": 14,
+      "int": 11,
+      "wis": 15,
+      "cha": 17,
+      "xp": 80,
+      "gold": 25
+    },
+    {
+      "turn": 18,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:18:45.955Z",
+      "name": "Atidorfa Sangre de Dragón",
+      "race": "Elfo",
+      "class": "Paladín",
+      "level": 1,
+      "hp": 11,
+      "maxHp": 11,
+      "ac": 16,
+      "str": 16,
+      "dex": 12,
+      "con": 14,
+      "int": 11,
+      "wis": 15,
+      "cha": 17,
+      "inventory": [
+        "Espada larga consagrada",
+        "Escudo",
+        "Cota de malla",
+        "Símbolo sagrado",
+        "Poción de curación",
+        "Cuerda (50 pies)",
+        "Kit de explorador"
+      ],
+      "trait": "Cree firmemente que el honor es más valioso que la vida, y siempre cumple sus promesas sin importar el costo personal",
+      "backstory": "Un noble paladín élfico que ha jurado proteger a los inocentes y defender la justicia con su vida",
+      "skills": [
+        "Religión",
+        "Intimidación",
+        "Medicina",
+        "Perspicacia"
+      ],
+      "xp": 120,
+      "gold": 25,
+      "status": "vivo"
+    },
+    {
+      "turn": 19,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:20:10.858Z",
+      "name": "Atidorfa Sangre de Dragón",
+      "race": "Elfo",
+      "class": "Paladín",
+      "level": 2,
+      "hp": 18,
+      "maxHp": 18,
+      "ac": 16,
+      "str": 16,
+      "dex": 12,
+      "con": 14,
+      "int": 11,
+      "wis": 16,
+      "cha": 17,
+      "inventory": [
+        "Espada larga bendita por Selenthia",
+        "Escudo",
+        "Cota de malla",
+        "Símbolo sagrado",
+        "Poción de curación",
+        "Cuerda (50 pies)",
+        "Kit de explorador",
+        "Bendición de Selenthia"
+      ],
+      "trait": "Cree firmemente que el honor es más valioso que la vida, y siempre cumple sus promesas sin importar el costo personal",
+      "backstory": "Un noble paladín élfico que ha jurado proteger a los inocentes y defender la justicia con su vida",
+      "skills": [
+        "Religión",
+        "Intimidación",
+        "Medicina",
+        "Perspicacia",
+        "Ataque Bendito"
+      ],
+      "xp": 320,
+      "gold": 100,
+      "status": "victorioso"
+    },
+    {
+      "turn": 3,
+      "gameId": "dnd_1775230591470",
+      "timestamp": "2026-04-03T15:43:34.431Z",
+      "name": "Atidorfa Sangre de Dragón",
+      "race": "Elfo",
+      "class": "Paladín",
+      "level": 2,
+      "hp": 18,
+      "maxHp": 18,
+      "ac": 16,
+      "str": 16,
+      "dex": 12,
+      "con": 14,
+      "int": 11,
+      "wis": 16,
+      "cha": 17,
+      "inventory": [
+        "Espada larga bendita por Selenthia",
+        "Escudo",
+        "Cota de malla",
+        "Símbolo sagrado",
+        "Poción de curación",
+        "Cuerda (50 pies)",
+        "Kit de explorador",
+        "Bendición de Selenthia"
+      ],
+      "trait": "Cree firmemente que el honor es más valioso que la vida, y siempre cumple sus promesas sin importar el costo personal",
+      "backstory": "Un noble paladín élfico que ha jurado proteger a los inocentes y defender la justicia con su vida",
+      "skills": [
+        "Religión",
+        "Intimidación",
+        "Medicina",
+        "Perspicacia",
+        "Ataque Bendito"
+      ],
+      "xp": 330,
+      "gold": 100,
+      "status": "vivo"
+    },
+    {
+      "turn": 5,
+      "gameId": "dnd_1775230591470",
+      "timestamp": "2026-04-03T15:46:51.478Z",
+      "name": "Atidorfa Sangre de Dragón",
+      "race": "Elfo",
+      "class": "Paladín",
+      "level": 2,
+      "hp": 18,
+      "maxHp": 18,
+      "ac": 16,
+      "str": 16,
+      "dex": 12,
+      "con": 14,
+      "int": 11,
+      "wis": 16,
+      "cha": 17,
+      "inventory": [
+        "Espada larga bendita por Selenthia",
+        "Escudo",
+        "Cota de malla",
+        "Símbolo sagrado",
+        "Poción de curación",
+        "Cuerda (50 pies)",
+        "Kit de explorador",
+        "Bendición de Selenthia"
+      ],
+      "trait": "Cree firmemente que el honor es más valioso que la vida, y siempre cumple sus promesas sin importar el costo personal",
+      "backstory": "Un noble paladín élfico que ha jurado proteger a los inocentes y defender la justicia con su vida",
+      "skills": [
+        "Religión",
+        "Intimidación",
+        "Medicina",
+        "Perspicacia",
+        "Ataque Bendito"
+      ],
+      "xp": 345,
+      "gold": 100,
+      "status": "vivo"
+    },
+    {
+      "turn": 2,
+      "gameId": "dnd_1775259790813",
+      "timestamp": "2026-04-03T23:44:20.048Z",
+      "name": "Atidorfa Sangre de Dragón",
+      "race": "Elfo",
+      "class": "Paladín",
+      "level": 2,
+      "hp": 18,
+      "maxHp": 18,
+      "ac": 16,
+      "str": 16,
+      "dex": 12,
+      "con": 14,
+      "int": 11,
+      "wis": 16,
+      "cha": 17,
+      "inventory": [
+        "Espada larga bendita por Selenthia",
+        "Escudo",
+        "Cota de malla",
+        "Símbolo sagrado",
+        "Poción de curación",
+        "Cuerda (50 pies)",
+        "Kit de explorador",
+        "Bendición de Selenthia",
+        "Pergamino del culto parcialmente descifrado"
+      ],
+      "trait": "Cree firmemente que el honor es más valioso que la vida, y siempre cumple sus promesas sin importar el costo personal",
+      "backstory": "Un noble paladín élfico que ha jurado proteger a los inocentes y defender la justicia con su vida",
+      "skills": [
+        "Religión",
+        "Intimidación",
+        "Medicina",
+        "Perspicacia",
+        "Ataque Bendito"
+      ],
+      "xp": 355,
+      "gold": 100,
+      "status": "vivo"
+    },
+    {
+      "turn": 4,
+      "gameId": "dnd_1775259790813",
+      "timestamp": "2026-04-03T23:45:33.607Z",
+      "name": "Atidorfa Sangre de Dragón",
+      "race": "Elfo",
+      "class": "Paladín",
+      "level": 2,
+      "hp": 18,
+      "maxHp": 18,
+      "ac": 16,
+      "str": 16,
+      "dex": 12,
+      "con": 14,
+      "int": 11,
+      "wis": 16,
+      "cha": 17,
+      "inventory": [
+        "Espada larga bendita por Selenthia",
+        "Escudo",
+        "Cota de malla",
+        "Símbolo sagrado",
+        "Poción de curación",
+        "Cuerda (50 pies)",
+        "Kit de explorador",
+        "Bendición de Selenthia",
+        "Pergamino del culto parcialmente descifrado"
+      ],
+      "trait": "Cree firmemente que el honor es más valioso que la vida, y siempre cumple sus promesas sin importar el costo personal",
+      "backstory": "Un noble paladín élfico que ha jurado proteger a los inocentes y defender la justicia con su vida",
+      "skills": [
+        "Religión",
+        "Intimidación",
+        "Medicina",
+        "Perspicacia",
+        "Ataque Bendito"
+      ],
+      "xp": 375,
+      "gold": 100,
+      "status": "vivo"
+    },
+    {
+      "turn": 5,
+      "gameId": "dnd_1775259790813",
+      "timestamp": "2026-04-03T23:46:49.483Z",
+      "name": "Atidorfa Sangre de Dragón",
+      "race": "Elfo",
+      "class": "Paladín",
+      "level": 2,
+      "hp": 18,
+      "maxHp": 18,
+      "ac": 16,
+      "str": 16,
+      "dex": 12,
+      "con": 14,
+      "int": 11,
+      "wis": 16,
+      "cha": 17,
+      "inventory": [
+        "Espada larga bendita por Selenthia",
+        "Escudo",
+        "Cota de malla",
+        "Símbolo sagrado",
+        "Poción de curación",
+        "Cuerda (50 pies)",
+        "Kit de explorador",
+        "Bendición de Selenthia",
+        "Pergamino del culto parcialmente descifrado"
+      ],
+      "trait": "Cree firmemente que el honor es más valioso que la vida, y siempre cumple sus promesas sin importar el costo personal",
+      "backstory": "Un noble paladín élfico que ha jurado proteger a los inocentes y defender la justicia con su vida",
+      "skills": [
+        "Religión",
+        "Intimidación",
+        "Medicina",
+        "Perspicacia",
+        "Ataque Bendito"
+      ],
+      "xp": 395,
+      "gold": 100,
+      "status": "vivo"
+    },
+    {
+      "turn": 9,
+      "gameId": "dnd_1775259790813",
+      "timestamp": "2026-04-03T23:51:29.556Z",
+      "name": "Atidorfa Sangre de Dragón",
+      "race": "Elfo",
+      "class": "Paladín",
+      "level": 2,
+      "hp": 18,
+      "maxHp": 18,
+      "ac": 16,
+      "str": 16,
+      "dex": 12,
+      "con": 14,
+      "int": 11,
+      "wis": 16,
+      "cha": 17,
+      "inventory": [
+        "Espada larga bendita por Selenthia",
+        "Escudo",
+        "Cota de malla",
+        "Símbolo sagrado",
+        "Poción de curación",
+        "Cuerda (50 pies)",
+        "Kit de explorador",
+        "Bendición de Selenthia",
+        "Pergamino del culto parcialmente descifrado"
+      ],
+      "trait": "Cree firmemente que el honor es más valioso que la vida, y siempre cumple sus promesas sin importar el costo personal",
+      "backstory": "Un noble paladín élfico que ha jurado proteger a los inocentes y defender la justicia con su vida",
+      "skills": [
+        "Religión",
+        "Intimidación",
+        "Medicina",
+        "Perspicacia",
+        "Ataque Bendito"
+      ],
+      "xp": 415,
+      "gold": 100,
+      "status": "vivo"
+    }
+  ],
+  "events": [
+    {
+      "type": "created",
+      "turn": 0,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:06:16.702Z",
+      "desc": "Atidorfa Sangre de Dragón fue creado como Elfo Paladín"
+    },
+    {
+      "type": "boss",
+      "turn": 11,
+      "gameId": "dnd_1775208762206",
+      "desc": "boss: ¡CRASH! El primer golpe contra las puertas de roble hace temblar toda la iglesia",
+      "timestamp": "2026-04-03T10:06:16.705Z"
+    },
+    {
+      "type": "loot",
+      "turn": 11,
+      "gameId": "dnd_1775208762206",
+      "desc": "Obtuvo Agua bendita",
+      "timestamp": "2026-04-03T10:06:16.706Z"
+    },
+    {
+      "type": "loot",
+      "turn": 11,
+      "gameId": "dnd_1775208762206",
+      "desc": "Obtuvo Aceite consagrado",
+      "timestamp": "2026-04-03T10:06:16.706Z"
+    },
+    {
+      "type": "loot",
+      "turn": 12,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:08:29.433Z",
+      "desc": "Obtuvo: Espada larga"
+    },
+    {
+      "type": "loot",
+      "turn": 12,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:08:29.433Z",
+      "desc": "Obtuvo: Escudo"
+    },
+    {
+      "type": "loot",
+      "turn": 12,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:08:29.433Z",
+      "desc": "Obtuvo: Cota de malla"
+    },
+    {
+      "type": "loot",
+      "turn": 12,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:08:29.433Z",
+      "desc": "Obtuvo: Símbolo sagrado"
+    },
+    {
+      "type": "loot",
+      "turn": 12,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:08:29.433Z",
+      "desc": "Obtuvo: Poción de curación"
+    },
+    {
+      "type": "loot",
+      "turn": 12,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:08:29.433Z",
+      "desc": "Obtuvo: Cuerda (50 pies)"
+    },
+    {
+      "type": "loot",
+      "turn": 12,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:08:29.433Z",
+      "desc": "Obtuvo: Kit de explorador"
+    },
+    {
+      "type": "loot",
+      "turn": 12,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:08:29.433Z",
+      "desc": "Obtuvo: Agua bendita"
+    },
+    {
+      "type": "loot",
+      "turn": 12,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:08:29.433Z",
+      "desc": "Obtuvo: Aceite consagrado"
+    },
+    {
+      "type": "loot",
+      "turn": 13,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:10:40.763Z",
+      "desc": "Obtuvo: Espada larga consagrada"
+    },
+    {
+      "type": "action",
+      "turn": 13,
+      "gameId": "dnd_1775208762206",
+      "desc": "Acción: Rociar agua bendita sobre tu espada para consagrarla tempora",
+      "timestamp": "2026-04-03T10:10:40.767Z"
+    },
+    {
+      "type": "boss",
+      "turn": 14,
+      "gameId": "dnd_1775208762206",
+      "desc": "boss: Aunque Atidorfa logra rociar el agua bendita sobre su espada, la tensión del mom",
+      "timestamp": "2026-04-03T10:12:51.255Z"
+    },
+    {
+      "type": "boss",
+      "turn": 17,
+      "gameId": "dnd_1775208762206",
+      "desc": "boss: Atidorfa se posiciona como un bastión inquebrantable junto a Kira, su escudo alz",
+      "timestamp": "2026-04-03T10:17:34.880Z"
+    },
+    {
+      "type": "action",
+      "turn": 17,
+      "gameId": "dnd_1775208762206",
+      "desc": "Acción: Mantener tu posición defensiva cerca de Kira, listo para pro",
+      "timestamp": "2026-04-03T10:17:34.885Z"
+    },
+    {
+      "type": "victory",
+      "turn": 18,
+      "gameId": "dnd_1775208762206",
+      "desc": "victory: ¡El ritual funciona! Ondas de luz plateada-dorada se expanden desde la antorcha ",
+      "timestamp": "2026-04-03T10:18:45.956Z"
+    },
+    {
+      "type": "levelup",
+      "turn": 19,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:20:10.858Z",
+      "desc": "Subió a nivel 2! (level: 1→2, hp: 11→18, maxHp: 11→18, wis: 15→16, xp: 120→320, gold: 25→100)"
+    },
+    {
+      "type": "loot",
+      "turn": 19,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:20:10.858Z",
+      "desc": "Obtuvo: Espada larga bendita por Selenthia"
+    },
+    {
+      "type": "loot",
+      "turn": 19,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:20:10.858Z",
+      "desc": "Obtuvo: Bendición de Selenthia"
+    },
+    {
+      "type": "levelup",
+      "turn": 19,
+      "gameId": "dnd_1775208762206",
+      "desc": "levelup: ¡Un milagro divino se despliega ante todos! El crítico éxito del ritual desencad",
+      "timestamp": "2026-04-03T10:20:10.860Z"
+    },
+    {
+      "type": "loot",
+      "turn": 19,
+      "gameId": "dnd_1775208762206",
+      "desc": "Obtuvo Espada larga bendita por Selenthia",
+      "timestamp": "2026-04-03T10:20:10.860Z"
+    },
+    {
+      "type": "loot",
+      "turn": 19,
+      "gameId": "dnd_1775208762206",
+      "desc": "Obtuvo Bendición de Selenthia",
+      "timestamp": "2026-04-03T10:20:10.862Z"
+    },
+    {
+      "type": "victory",
+      "turn": 20,
+      "gameId": "dnd_1775208762206",
+      "desc": "victory: Los primeros rayos del amanecer se filtran a través de las ventanas purificadas ",
+      "timestamp": "2026-04-03T10:23:04.147Z"
+    },
+    {
+      "type": "action",
+      "turn": 3,
+      "gameId": "dnd_1775230591470",
+      "desc": "Acción: Ofrecer formalmente tus servicios como paladín de Selenthia ",
+      "timestamp": "2026-04-03T15:43:34.432Z"
+    },
+    {
+      "type": "loot",
+      "turn": 2,
+      "gameId": "dnd_1775259790813",
+      "timestamp": "2026-04-03T23:44:20.048Z",
+      "desc": "Obtuvo: Pergamino del culto parcialmente descifrado"
+    },
+    {
+      "type": "loot",
+      "turn": 2,
+      "gameId": "dnd_1775259790813",
+      "desc": "Obtuvo Pergamino del culto parcialmente descifrado",
+      "timestamp": "2026-04-03T23:44:20.049Z"
+    },
+    {
+      "type": "action",
+      "turn": 2,
+      "gameId": "dnd_1775259790813",
+      "desc": "Acción: Examinar el pergamino con tu conocimiento divino para descif",
+      "timestamp": "2026-04-03T23:44:20.050Z"
+    },
+    {
+      "type": "victory",
+      "turn": 5,
+      "gameId": "dnd_1775259790813",
+      "desc": "victory: Atidorfa entrega el pergamino a Eldrin mientras alza su símbolo sagrado. Tira Sa",
+      "timestamp": "2026-04-03T23:46:49.484Z"
+    },
+    {
+      "type": "action",
+      "turn": 5,
+      "gameId": "dnd_1775259790813",
+      "desc": "Acción: Sugerir que Eldrin examine el pergamino con su magia arcana ",
+      "timestamp": "2026-04-03T23:46:49.485Z"
+    },
+    {
+      "type": "boss",
+      "turn": 6,
+      "gameId": "dnd_1775259790813",
+      "desc": "boss: Mientras los aventureros debaten sus próximos pasos, un estruendo resonante sacu",
+      "timestamp": "2026-04-03T23:47:12.022Z"
+    },
+    {
+      "type": "action",
+      "turn": 9,
+      "gameId": "dnd_1775259790813",
+      "desc": "Acción: Activar Ataque Bendito contra la Sombra herida para rematarl",
+      "timestamp": "2026-04-03T23:51:29.559Z"
+    },
+    {
+      "type": "action",
+      "turn": 12,
+      "gameId": "dnd_1775259790813",
+      "desc": "Acción: Resultado de tirada de Destreza + Armas arrojadizas: 14 (DC ",
+      "timestamp": "2026-04-03T23:54:38.208Z"
+    }
+  ],
+  "combatRecord": {
+    "fights": 18,
+    "wins": 0,
+    "kills": 0,
+    "damageDealt": 0,
+    "damageTaken": 0,
+    "crits": 0,
+    "fumbles": 0,
+    "deathSaves": {
+      "success": 0,
+      "fail": 0
+    },
+    "timesDown": 0
+  },
+  "skillsUsed": {
+    "Perspicacia": 1,
+    "Ataque Bendito": 1,
+    "Medicina": 1,
+    "Inteligencia + Religión": 1,
+    "Sabiduría + Religión": 1,
+    "Fuerza + Religión": 1
+  },
+  "itemsFound": [
+    {
+      "item": "Espada larga",
+      "turn": 12,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:08:29.433Z"
+    },
+    {
+      "item": "Escudo",
+      "turn": 12,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:08:29.433Z"
+    },
+    {
+      "item": "Cota de malla",
+      "turn": 12,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:08:29.433Z"
+    },
+    {
+      "item": "Símbolo sagrado",
+      "turn": 12,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:08:29.433Z"
+    },
+    {
+      "item": "Poción de curación",
+      "turn": 12,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:08:29.433Z"
+    },
+    {
+      "item": "Cuerda (50 pies)",
+      "turn": 12,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:08:29.433Z"
+    },
+    {
+      "item": "Kit de explorador",
+      "turn": 12,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:08:29.433Z"
+    },
+    {
+      "item": "Agua bendita",
+      "turn": 12,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:08:29.433Z"
+    },
+    {
+      "item": "Aceite consagrado",
+      "turn": 12,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:08:29.433Z"
+    },
+    {
+      "item": "Espada larga consagrada",
+      "turn": 13,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:10:40.763Z"
+    },
+    {
+      "item": "Espada larga bendita por Selenthia",
+      "turn": 19,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:20:10.858Z"
+    },
+    {
+      "item": "Bendición de Selenthia",
+      "turn": 19,
+      "gameId": "dnd_1775208762206",
+      "timestamp": "2026-04-03T10:20:10.858Z"
+    },
+    {
+      "item": "Pergamino del culto parcialmente descifrado",
+      "turn": 2,
+      "gameId": "dnd_1775259790813",
+      "timestamp": "2026-04-03T23:44:20.048Z"
+    }
+  ],
+  "relationships": {},
+  "titles": [],
+  "games": [
+    "dnd_1775208762206",
+    "dnd_1775230591470",
+    "dnd_1775259790813"
+  ],
+  "currentStats": {
+    "level": 2,
+    "hp": 18,
+    "maxHp": 18,
+    "ac": 16,
+    "str": 16,
+    "dex": 12,
+    "con": 14,
+    "int": 11,
+    "wis": 16,
+    "cha": 17,
+    "xp": 415,
+    "gold": 100,
+    "inventory": [
+      "Espada larga bendita por Selenthia",
+      "Escudo",
+      "Cota de malla",
+      "Símbolo sagrado",
+      "Poción de curación",
+      "Cuerda (50 pies)",
+      "Kit de explorador",
+      "Bendición de Selenthia",
+      "Pergamino del culto parcialmente descifrado"
+    ],
+    "name": "Atidorfa Sangre de Dragón",
+    "race": "Elfo",
+    "class": "Paladín",
+    "trait": "Cree firmemente que el honor es más valioso que la vida, y siempre cumple sus promesas sin importar el costo personal",
+    "backstory": "Un noble paladín élfico que ha jurado proteger a los inocentes y defender la justicia con su vida",
+    "skills": [
+      "Religión",
+      "Intimidación",
+      "Medicina",
+      "Perspicacia",
+      "Ataque Bendito"
+    ],
+    "status": "vivo"
+  },
+  "summary": "Atidorfa Sangre de Dragón: Elfo Paladín Nv1. Recién creado."
+}

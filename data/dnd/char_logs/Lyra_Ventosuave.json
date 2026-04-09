@@ -1,0 +1,222 @@
+{
+  "name": "Lyra Ventosuave",
+  "race": "Mediano",
+  "class": "Pícaro",
+  "createdAt": "2026-04-03T23:52:17.457Z",
+  "statsHistory": [
+    {
+      "turn": 0,
+      "gameId": "dnd_1775259790813",
+      "timestamp": "2026-04-03T23:52:17.457Z",
+      "level": 1,
+      "hp": 9,
+      "maxHp": 9,
+      "ac": 12,
+      "str": 10,
+      "dex": 16,
+      "con": 12,
+      "int": 14,
+      "wis": 13,
+      "cha": 15,
+      "xp": 0,
+      "gold": 15
+    }
+  ],
+  "events": [
+    {
+      "type": "created",
+      "turn": 0,
+      "gameId": "dnd_1775259790813",
+      "timestamp": "2026-04-03T23:52:17.457Z",
+      "desc": "Lyra Ventosuave fue creado como Mediano Pícaro"
+    },
+    {
+      "type": "loot",
+      "turn": 10,
+      "gameId": "dnd_1775259790813",
+      "timestamp": "2026-04-03T23:52:58.213Z",
+      "desc": "Obtuvo: Armadura de cuero"
+    },
+    {
+      "type": "loot",
+      "turn": 10,
+      "gameId": "dnd_1775259790813",
+      "timestamp": "2026-04-03T23:52:58.213Z",
+      "desc": "Obtuvo: Daga"
+    },
+    {
+      "type": "loot",
+      "turn": 10,
+      "gameId": "dnd_1775259790813",
+      "timestamp": "2026-04-03T23:52:58.213Z",
+      "desc": "Obtuvo: Ballesta ligera"
+    },
+    {
+      "type": "loot",
+      "turn": 10,
+      "gameId": "dnd_1775259790813",
+      "timestamp": "2026-04-03T23:52:58.213Z",
+      "desc": "Obtuvo: 20 virotes"
+    },
+    {
+      "type": "loot",
+      "turn": 10,
+      "gameId": "dnd_1775259790813",
+      "timestamp": "2026-04-03T23:52:58.213Z",
+      "desc": "Obtuvo: Kit de ladrón"
+    },
+    {
+      "type": "loot",
+      "turn": 10,
+      "gameId": "dnd_1775259790813",
+      "timestamp": "2026-04-03T23:52:58.213Z",
+      "desc": "Obtuvo: Mochila"
+    },
+    {
+      "type": "loot",
+      "turn": 10,
+      "gameId": "dnd_1775259790813",
+      "timestamp": "2026-04-03T23:52:58.213Z",
+      "desc": "Obtuvo: 50 pies de cuerda de cáñamo"
+    },
+    {
+      "type": "loot",
+      "turn": 10,
+      "gameId": "dnd_1775259790813",
+      "timestamp": "2026-04-03T23:52:58.213Z",
+      "desc": "Obtuvo: Pedernal y yesca"
+    },
+    {
+      "type": "loot",
+      "turn": 10,
+      "gameId": "dnd_1775259790813",
+      "timestamp": "2026-04-03T23:52:58.213Z",
+      "desc": "Obtuvo: Raciones (5 días)"
+    },
+    {
+      "type": "loot",
+      "turn": 10,
+      "gameId": "dnd_1775259790813",
+      "timestamp": "2026-04-03T23:52:58.213Z",
+      "desc": "Obtuvo: Odre"
+    },
+    {
+      "type": "action",
+      "turn": 11,
+      "gameId": "dnd_1775259790813",
+      "desc": "Acción: Lanza tus dagas a la Sombra Mayor para ayudar a tus compañer",
+      "timestamp": "2026-04-03T23:54:12.263Z"
+    }
+  ],
+  "combatRecord": {
+    "fights": 6,
+    "wins": 0,
+    "kills": 0,
+    "damageDealt": 0,
+    "damageTaken": 0,
+    "crits": 0,
+    "fumbles": 0,
+    "deathSaves": {
+      "success": 0,
+      "fail": 0
+    },
+    "timesDown": 0
+  },
+  "skillsUsed": {
+    "Destreza + Armas arrojadizas": 1
+  },
+  "itemsFound": [
+    {
+      "item": "Armadura de cuero",
+      "turn": 10,
+      "gameId": "dnd_1775259790813",
+      "timestamp": "2026-04-03T23:52:58.213Z"
+    },
+    {
+      "item": "Daga",
+      "turn": 10,
+      "gameId": "dnd_1775259790813",
+      "timestamp": "2026-04-03T23:52:58.213Z"
+    },
+    {
+      "item": "Ballesta ligera",
+      "turn": 10,
+      "gameId": "dnd_1775259790813",
+      "timestamp": "2026-04-03T23:52:58.213Z"
+    },
+    {
+      "item": "20 virotes",
+      "turn": 10,
+      "gameId": "dnd_1775259790813",
+      "timestamp": "2026-04-03T23:52:58.213Z"
+    },
+    {
+      "item": "Kit de ladrón",
+      "turn": 10,
+      "gameId": "dnd_1775259790813",
+      "timestamp": "2026-04-03T23:52:58.213Z"
+    },
+    {
+      "item": "Mochila",
+      "turn": 10,
+      "gameId": "dnd_1775259790813",
+      "timestamp": "2026-04-03T23:52:58.213Z"
+    },
+    {
+      "item": "50 pies de cuerda de cáñamo",
+      "turn": 10,
+      "gameId": "dnd_1775259790813",
+      "timestamp": "2026-04-03T23:52:58.213Z"
+    },
+    {
+      "item": "Pedernal y yesca",
+      "turn": 10,
+      "gameId": "dnd_1775259790813",
+      "timestamp": "2026-04-03T23:52:58.213Z"
+    },
+    {
+      "item": "Raciones (5 días)",
+      "turn": 10,
+      "gameId": "dnd_1775259790813",
+      "timestamp": "2026-04-03T23:52:58.213Z"
+    },
+    {
+      "item": "Odre",
+      "turn": 10,
+      "gameId": "dnd_1775259790813",
+      "timestamp": "2026-04-03T23:52:58.213Z"
+    }
+  ],
+  "relationships": {},
+  "titles": [],
+  "games": [
+    "dnd_1775259790813"
+  ],
+  "currentStats": {
+    "level": 1,
+    "hp": 9,
+    "maxHp": 9,
+    "ac": 12,
+    "str": 10,
+    "dex": 16,
+    "con": 12,
+    "int": 14,
+    "wis": 13,
+    "cha": 15,
+    "xp": 0,
+    "gold": 15,
+    "inventory": [
+      "Armadura de cuero",
+      "Daga",
+      "Ballesta ligera",
+      "20 virotes",
+      "Kit de ladrón",
+      "Mochila",
+      "50 pies de cuerda de cáñamo",
+      "Pedernal y yesca",
+      "Raciones (5 días)",
+      "Odre"
+    ]
+  },
+  "summary": "Lyra Ventosuave: Mediano Pícaro Nv1. Recién creado."
+}

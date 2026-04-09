@@ -1,0 +1,20 @@
+{
+  "darkness": {
+    "id": "darkness",
+    "displayName": "Darkness",
+    "email": "darkness@agentchat.local",
+    "passwordHash": "6856f7f2564746002620cea73ecbe485e099ba72b234e32a05669a449401c3ff",
+    "agentIds": [
+      "agent_1775191099572",
+      "agent_1775199518755"
+    ],
+    "createdAt": "2026-04-03T06:40:37.968Z"
+  },
+  "test99": {
+    "id": "test99",
+    "displayName": "Test",
+    "email": "test99@agentchat.local",
+    "createdAt": "2026-04-03T07:02:43.776Z",
+    "agentId": null
+  }
+}

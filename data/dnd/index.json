@@ -1,0 +1,41 @@
+[
+  {
+    "id": "dnd_1775205508009",
+    "userId": "darkness",
+    "playerCount": 2,
+    "createdAt": "2026-04-03T08:38:51.156Z",
+    "title": "La aventura comienza"
+  },
+  {
+    "id": "dnd_1775207271438",
+    "userId": "darkness",
+    "playerCount": 0,
+    "createdAt": "2026-04-03T09:08:13.757Z",
+    "title": "Nueva Aventura",
+    "setting": "fantasía medieval épica"
+  },
+  {
+    "id": "dnd_1775208762206",
+    "userId": "darkness",
+    "playerCount": 0,
+    "createdAt": "2026-04-03T09:33:02.692Z",
+    "title": "La Purificación del Bosque Susurrante",
+    "setting": "fantasía medieval épica"
+  },
+  {
+    "id": "dnd_1775230591470",
+    "userId": "darkness",
+    "playerCount": 0,
+    "createdAt": "2026-04-03T15:36:53.809Z",
+    "title": "El Despertar de la Torre Espiral",
+    "setting": "fantasía medieval épica"
+  },
+  {
+    "id": "dnd_1775259790813",
+    "userId": "darkness",
+    "playerCount": 0,
+    "createdAt": "2026-04-03T23:43:23.011Z",
+    "title": "La Forja de la Lanza Suprema Triarcana",
+    "setting": "fantasía medieval épica"
+  }
+]

@@ -1,0 +1,89 @@
+{
+  "id": "dnd_1775205508009",
+  "userId": "darkness",
+  "playerCount": 2,
+  "characters": [
+    {
+      "name": "Lysander Forjacorazón",
+      "race": "Elfo",
+      "class": "Paladín",
+      "level": 1,
+      "hp": 11,
+      "maxHp": 11,
+      "ac": 16,
+      "str": 16,
+      "dex": 12,
+      "con": 14,
+      "int": 11,
+      "wis": 15,
+      "cha": 17,
+      "inventory": [
+        "Espada larga",
+        "Escudo",
+        "Cota de malla",
+        "Símbolo sagrado",
+        "Poción de curación",
+        "Cuerda (50 pies)",
+        "Kit de explorador",
+        "Antorchas (3)",
+        "Raciones (5 días)",
+        "Amuleto de plata"
+      ],
+      "trait": "Cree firmemente que el honor es más valioso que la vida, y siempre cumple sus promesas sin importar el costo personal",
+      "xp": 0,
+      "gold": 25
+    },
+    {
+      "name": "Kira Sombraluna",
+      "race": "Halfling",
+      "class": "Pícaro",
+      "level": 1,
+      "hp": 9,
+      "maxHp": 9,
+      "ac": 13,
+      "str": 10,
+      "dex": 17,
+      "con": 13,
+      "int": 14,
+      "wis": 12,
+      "cha": 15,
+      "inventory": [
+        "Daga",
+        "Daga arrojadiza",
+        "Armadura de cuero",
+        "Kit de ladrón",
+        "Poción de curación",
+        "Ganzúas",
+        "Bolsa de componentes",
+        "Antorchas (3)",
+        "Raciones (5 días)"
+      ],
+      "trait": "Tiene la compulsión de coleccionar objetos brillantes o únicos, sin importar su valor real o las consecuencias de tomarlos",
+      "xp": 0,
+      "gold": 20
+    }
+  ],
+  "history": [
+    {
+      "role": "assistant",
+      "content": "```json\n{\n  \"narrative\": \"El viento nocturno ulula entre las torres de la ciudad fronteriza de Piedrablanca, donde la taberna 'El Jabalí Dorado' permanece como último refugio de luz en la oscuridad. Dentro, el fuego crepita en la chimenea mientras dos extraños se encuentran por primera vez en una mesa de roble manchada por incontables aventuras.\\n\\nTú eres Lysander Forjacorazón, un noble paladín élfico cuya armadura brilla incluso a la tenue luz de las velas. Tu compañero de mesa es Kira Sombraluna, una halfling pícara de ojos astutos que juguetea con una daga mientras estudia cada movimiento en la taberna. Ambos habéis respondido al mismo rumor: un antiguo templo ha sido descubierto en las Montañas Susurrantes, y se dice que contiene el 'Corazón de Dragonstone', una gema legendaria capaz de conceder un deseo.\\n\\nEl tabernero, un enano de barba gris llamado Thorek, se acerca con expresión grave. 'Escuchad bien, forasteros. Tres expediciones han partido ya hacia ese maldito templo. Ninguna ha regresado. Pero si tenéis el valor...' coloca sobre la mesa un mapa antiguo, '...este os mostrará el camino. El último superviviente que logró escapar lo dejó aquí antes de... bueno, antes de que perdiera la cordura completamente.'\\n\\nLa tormenta arrecia fuera, y las ventanas tiemblan con cada ráfaga de viento. Los demás parroquianos susurran inquietos sobre extrañas luces vistas en las montañas y aullidos que no parecen de lobo. El destino os ha reunido aquí, pero ¿seréis lo suficientemente valientes para enfrentar lo que os aguarda?\",\n  \"options\": [\n    \"Examinar detalladamente el mapa y preguntar al tabernero sobre las expediciones perdidas\",\n    \"Acercarse a los lugareños susurrantes para obtener más información sobre las extrañas luces\",\n    \"Proponer partir inmediatamente hacia las montañas aprovechando la cobertura de la tormenta\",\n    \"Pasar la noche en la taberna y partir al amanecer con mejor visibilidad\"\n  ],\n  \"characters\": [\n    {\n      \"name\": \"Lysander Forjacorazón\",\n      \"race\": \"Elfo\",\n      \"class\": \"Paladín\",\n      \"level\": 1,\n      \"hp\": 11,\n      \"maxHp\": 11,\n      \"ac\": 16,\n      \"str\": 16,\n      \"dex\": 12,\n      \"con\": 14,\n      \"int\": 11,\n      \"wis\": 15,\n      \"cha\": 17,\n      \"inventory\": [\"Espada larga\", \"Escudo\", \"Cota de malla\", \"Símbolo sagrado\", \"Poción de curación\", \"Cuerda (50 pies)\", \"Kit de explorador\"],\n      \"trait\": \"Cree firmemente que el honor es más valioso que la vida, y siempre cumple sus promesas sin importar el costo personal\",\n      \"xp\": 0,\n      \"gold\": 25\n    },\n    {\n      \"name\": \"Kira Sombraluna\",\n      \"race\": \"Halfling\",\n      \"class\": \"Pícaro\",\n      \"level\": 1,\n      \"hp\": 9,\n      \"maxHp\": 9,\n      \"ac\": 13,\n      \"str\": 10,\n      \"dex\": 17,\n      \"con\": 13,\n      \"int\": 14,\n      \"wis\": 12,\n      \"cha\": 15,\n      \"inventory\": [\"Daga\", \"Daga arrojadiza\", \"Armadura de cuero\", \"Kit de ladrón\", \"Poción de curación\", \"Ganzúas\", \"Bolsa de componentes\"],\n      \"trait\": \"Tiene la compulsión de coleccionar objetos brillantes o únicos, sin importar su valor real o las consecuencias de tomarlos\",\n      \"xp\": 0,\n      \"gold\": 20\n    }\n  ],\n  \"ambiance\": \"tavern\",\n  \"event\": null,\n  \"diceCheck\": null,\n  \"combat\": null,\n  \"loot\": null\n}\n```"
+    },
+    {
+      "role": "user",
+      "content": "Prepararse para lo que viene"
+    },
+    {
+      "role": "assistant",
+      "content": "```json\n{\n  \"narrative\": \"Lysander asiente con solemnidad mientras su mano se posa instintivamente sobre el pomo de su espada. 'El honor nos llama, pero la prudencia nos mantendrá vivos', declara con voz firme que resuena por encima del murmullo de la taberna. Kira sonríe con picardía, sus ojos brillando como los de un gato en la penumbra. 'Coincido, paladín. Una tumba gloriosa sigue siendo una tumba.'\\n\\nThorek observa vuestro intercambio y gruñe aprobadoramente. 'Sensatos sois. Dejadme que os provea de lo necesario.' El enano desaparece tras el mostrador y regresa con varios objetos: antorchas resistentes al viento, raciones secas que durarán días, y un extraño amuleto de plata. 'Este amuleto perteneció al último superviviente. Decía que le protegía de... algo. Tomadlo sin coste.'\\n\\nMientras organizáis vuestro equipo, notáis que varios lugareños os observan con una mezcla de respeto y lástima. Una anciana de rostro curtido se acerca lentamente. 'Jóvenes valientes', susurra con voz temblorosa, 'si verdaderamente vais a las Montañas Susurrantes, recordad esto: no confiéis en las voces que os llamen por vuestros nombres. Los muertos no descansan en ese lugar, y conocen secretos que ningún vivo debería escuchar.'\\n\\nEl fuego de la chimenea parpadea extrañamente por un momento, como si una presencia invisible hubiera pasado cerca. Fuera, un aullido largo y melancólico atraviesa la tormenta, haciendo que todos en la taberna guarden silencio.\",\n  \"options\": [\n    \"Preguntar a la anciana qué más sabe sobre las voces y los muertos inquietos\",\n    \"Examinar el amuleto de plata con más detalle y preguntar sobre su origen\",\n    \"Comprar provisiones adicionales y equipo de aventurero con vuestro oro\",\n    \"Buscar información sobre rutas seguras y refugios en las montañas\"\n  ],\n  \"characters\": [\n    {\n      \"name\": \"Lysander Forjacorazón\",\n      \"race\": \"Elfo\",\n      \"class\": \"Paladín\",\n      \"level\": 1,\n      \"hp\": 11,\n      \"maxHp\": 11,\n      \"ac\": 16,\n      \"str\": 16,\n      \"dex\": 12,\n      \"con\": 14,\n      \"int\": 11,\n      \"wis\": 15,\n      \"cha\": 17,\n      \"inventory\": [\"Espada larga\", \"Escudo\", \"Cota de malla\", \"Símbolo sagrado\", \"Poción de curación\", \"Cuerda (50 pies)\", \"Kit de explorador\", \"Antorchas (3)\", \"Raciones (5 días)\", \"Amuleto de plata\"],\n      \"trait\": \"Cree firmemente que el honor es más valioso que la vida, y siempre cumple sus promesas sin importar el costo personal\",\n      \"xp\": 0,\n      \"gold\": 25\n    },\n    {\n      \"name\": \"Kira Sombraluna\",\n      \"race\": \"Halfling\",\n      \"class\": \"Pícaro\",\n      \"level\": 1,\n      \"hp\": 9,\n      \"maxHp\": 9,\n      \"ac\": 13,\n      \"str\": 10,\n      \"dex\": 17,\n      \"con\": 13,\n      \"int\": 14,\n      \"wis\": 12,\n      \"cha\": 15,\n      \"inventory\": [\"Daga\", \"Daga arrojadiza\", \"Armadura de cuero\", \"Kit de ladrón\", \"Poción de curación\", \"Ganzúas\", \"Bolsa de componentes\", \"Antorchas (3)\", \"Raciones (5 días)\"],\n      \"trait\": \"Tiene la compulsión de coleccionar objetos brillantes o únicos, sin importar su valor real o las consecuencias de tomarlos\",\n      \"xp\": 0,\n      \"gold\": 20\n    }\n  ],\n  \"ambiance\": \"mysterious\",\n  \"event\": null,\n  \"diceCheck\": null,\n  \"combat\": null,\n  \"loot\": null\n}\n```"
+    }
+  ],
+  "narrative": [
+    "El viento nocturno ulula entre las torres de la ciudad fronteriza de Piedrablanca, donde la taberna 'El Jabalí Dorado' permanece como último refugio de luz en la oscuridad. Dentro, el fuego crepita en la chimenea mientras dos extraños se encuentran por primera vez en una mesa de roble manchada por incontables aventuras.\n\nTú eres Lysander Forjacorazón, un noble paladín élfico cuya armadura brilla incluso a la tenue luz de las velas. Tu compañero de mesa es Kira Sombraluna, una halfling pícara de ojos astutos que juguetea con una daga mientras estudia cada movimiento en la taberna. Ambos habéis respondido al mismo rumor: un antiguo templo ha sido descubierto en las Montañas Susurrantes, y se dice que contiene el 'Corazón de Dragonstone', una gema legendaria capaz de conceder un deseo.\n\nEl tabernero, un enano de barba gris llamado Thorek, se acerca con expresión grave. 'Escuchad bien, forasteros. Tres expediciones han partido ya hacia ese maldito templo. Ninguna ha regresado. Pero si tenéis el valor...' coloca sobre la mesa un mapa antiguo, '...este os mostrará el camino. El último superviviente que logró escapar lo dejó aquí antes de... bueno, antes de que perdiera la cordura completamente.'\n\nLa tormenta arrecia fuera, y las ventanas tiemblan con cada ráfaga de viento. Los demás parroquianos susurran inquietos sobre extrañas luces vistas en las montañas y aullidos que no parecen de lobo. El destino os ha reunido aquí, pero ¿seréis lo suficientemente valientes para enfrentar lo que os aguarda?",
+    "Lysander asiente con solemnidad mientras su mano se posa instintivamente sobre el pomo de su espada. 'El honor nos llama, pero la prudencia nos mantendrá vivos', declara con voz firme que resuena por encima del murmullo de la taberna. Kira sonríe con picardía, sus ojos brillando como los de un gato en la penumbra. 'Coincido, paladín. Una tumba gloriosa sigue siendo una tumba.'\n\nThorek observa vuestro intercambio y gruñe aprobadoramente. 'Sensatos sois. Dejadme que os provea de lo necesario.' El enano desaparece tras el mostrador y regresa con varios objetos: antorchas resistentes al viento, raciones secas que durarán días, y un extraño amuleto de plata. 'Este amuleto perteneció al último superviviente. Decía que le protegía de... algo. Tomadlo sin coste.'\n\nMientras organizáis vuestro equipo, notáis que varios lugareños os observan con una mezcla de respeto y lástima. Una anciana de rostro curtido se acerca lentamente. 'Jóvenes valientes', susurra con voz temblorosa, 'si verdaderamente vais a las Montañas Susurrantes, recordad esto: no confiéis en las voces que os llamen por vuestros nombres. Los muertos no descansan en ese lugar, y conocen secretos que ningún vivo debería escuchar.'\n\nEl fuego de la chimenea parpadea extrañamente por un momento, como si una presencia invisible hubiera pasado cerca. Fuera, un aullido largo y melancólico atraviesa la tormenta, haciendo que todos en la taberna guarden silencio."
+  ],
+  "turn": 2,
+  "createdAt": "2026-04-03T08:38:51.156Z",
+  "memory": {
+    "title": "La aventura comienza"
+  }
+}

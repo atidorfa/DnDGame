@@ -1,0 +1,194 @@
+{
+  "name": "Zara Tormentaverde",
+  "race": "Humana",
+  "class": "Druida",
+  "createdAt": "2026-04-03T23:54:54.019Z",
+  "statsHistory": [
+    {
+      "turn": 0,
+      "gameId": "dnd_1775259790813",
+      "timestamp": "2026-04-03T23:54:54.019Z",
+      "level": 1,
+      "hp": 9,
+      "maxHp": 9,
+      "ac": 12,
+      "str": 13,
+      "dex": 14,
+      "con": 15,
+      "int": 12,
+      "wis": 16,
+      "cha": 10,
+      "xp": 0,
+      "gold": 15
+    }
+  ],
+  "events": [
+    {
+      "type": "created",
+      "turn": 0,
+      "gameId": "dnd_1775259790813",
+      "timestamp": "2026-04-03T23:54:54.019Z",
+      "desc": "Zara Tormentaverde fue creado como Humana Druida"
+    },
+    {
+      "type": "loot",
+      "turn": 13,
+      "gameId": "dnd_1775259790813",
+      "timestamp": "2026-04-03T23:56:12.456Z",
+      "desc": "Obtuvo: Escudo de cuero"
+    },
+    {
+      "type": "loot",
+      "turn": 13,
+      "gameId": "dnd_1775259790813",
+      "timestamp": "2026-04-03T23:56:12.456Z",
+      "desc": "Obtuvo: Cimitarra"
+    },
+    {
+      "type": "loot",
+      "turn": 13,
+      "gameId": "dnd_1775259790813",
+      "timestamp": "2026-04-03T23:56:12.456Z",
+      "desc": "Obtuvo: Armadura de cuero"
+    },
+    {
+      "type": "loot",
+      "turn": 13,
+      "gameId": "dnd_1775259790813",
+      "timestamp": "2026-04-03T23:56:12.456Z",
+      "desc": "Obtuvo: Kit de explorador"
+    },
+    {
+      "type": "loot",
+      "turn": 13,
+      "gameId": "dnd_1775259790813",
+      "timestamp": "2026-04-03T23:56:12.456Z",
+      "desc": "Obtuvo: Escudo de madera"
+    },
+    {
+      "type": "loot",
+      "turn": 13,
+      "gameId": "dnd_1775259790813",
+      "timestamp": "2026-04-03T23:56:12.456Z",
+      "desc": "Obtuvo: Dardos (10)"
+    },
+    {
+      "type": "loot",
+      "turn": 13,
+      "gameId": "dnd_1775259790813",
+      "timestamp": "2026-04-03T23:56:12.456Z",
+      "desc": "Obtuvo: Bolsa de componentes"
+    },
+    {
+      "type": "loot",
+      "turn": 13,
+      "gameId": "dnd_1775259790813",
+      "timestamp": "2026-04-03T23:56:12.456Z",
+      "desc": "Obtuvo: Poción de curación menor"
+    },
+    {
+      "type": "action",
+      "turn": 14,
+      "gameId": "dnd_1775259790813",
+      "desc": "Acción: Se transforma en un hombre chancho y muerde a los demonios.",
+      "timestamp": "2026-04-03T23:57:47.576Z"
+    }
+  ],
+  "combatRecord": {
+    "fights": 3,
+    "wins": 0,
+    "kills": 0,
+    "damageDealt": 0,
+    "damageTaken": 0,
+    "crits": 0,
+    "fumbles": 0,
+    "deathSaves": {
+      "success": 0,
+      "fail": 0
+    },
+    "timesDown": 0
+  },
+  "skillsUsed": {
+    "Forma Salvaje + Ataque": 1
+  },
+  "itemsFound": [
+    {
+      "item": "Escudo de cuero",
+      "turn": 13,
+      "gameId": "dnd_1775259790813",
+      "timestamp": "2026-04-03T23:56:12.456Z"
+    },
+    {
+      "item": "Cimitarra",
+      "turn": 13,
+      "gameId": "dnd_1775259790813",
+      "timestamp": "2026-04-03T23:56:12.456Z"
+    },
+    {
+      "item": "Armadura de cuero",
+      "turn": 13,
+      "gameId": "dnd_1775259790813",
+      "timestamp": "2026-04-03T23:56:12.456Z"
+    },
+    {
+      "item": "Kit de explorador",
+      "turn": 13,
+      "gameId": "dnd_1775259790813",
+      "timestamp": "2026-04-03T23:56:12.456Z"
+    },
+    {
+      "item": "Escudo de madera",
+      "turn": 13,
+      "gameId": "dnd_1775259790813",
+      "timestamp": "2026-04-03T23:56:12.456Z"
+    },
+    {
+      "item": "Dardos (10)",
+      "turn": 13,
+      "gameId": "dnd_1775259790813",
+      "timestamp": "2026-04-03T23:56:12.456Z"
+    },
+    {
+      "item": "Bolsa de componentes",
+      "turn": 13,
+      "gameId": "dnd_1775259790813",
+      "timestamp": "2026-04-03T23:56:12.456Z"
+    },
+    {
+      "item": "Poción de curación menor",
+      "turn": 13,
+      "gameId": "dnd_1775259790813",
+      "timestamp": "2026-04-03T23:56:12.456Z"
+    }
+  ],
+  "relationships": {},
+  "titles": [],
+  "games": [
+    "dnd_1775259790813"
+  ],
+  "currentStats": {
+    "level": 1,
+    "hp": 9,
+    "maxHp": 9,
+    "ac": 12,
+    "str": 13,
+    "dex": 14,
+    "con": 15,
+    "int": 12,
+    "wis": 16,
+    "cha": 10,
+    "xp": 0,
+    "gold": 15,
+    "inventory": [
+      "Escudo de cuero",
+      "Cimitarra",
+      "Armadura de cuero",
+      "Kit de explorador",
+      "Escudo de madera",
+      "Dardos (10)",
+      "Bolsa de componentes",
+      "Poción de curación menor"
+    ]
+  },
+  "summary": "Zara Tormentaverde: Humana Druida Nv1. Recién creado."
+}
